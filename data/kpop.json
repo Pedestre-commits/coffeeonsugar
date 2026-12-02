@@ -216,6 +216,21 @@
       "photos": [],
       "ticket_stub": null,
       "upcoming": true
+    },
+    {
+      "id": "babymonster-2027-amsterdam",
+      "artist": "BABYMONSTER",
+      "tour": "",
+      "date": "2027-04-04",
+      "venue": "",
+      "city": "Amsterdam, Netherlands",
+      "went_with": [],
+      "rating": null,
+      "setlist": [],
+      "notes": "",
+      "photos": [],
+      "ticket_stub": null,
+      "upcoming": true
     }
   ],
   "groups": [
