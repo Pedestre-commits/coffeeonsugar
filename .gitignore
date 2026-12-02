@@ -18,3 +18,7 @@ skills-lock.json
 *.tmp
 Thumbs.db
 .DS_Store
+
+# Local session logs and notes: not for the public remote
+.shaingan/
+/context.md
